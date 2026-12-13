@@ -39,7 +39,7 @@ class CIFAKE_CNN(nn.Module):
     
 
 # ResNet-18 Transfer Learning
-class CIFAKE_ResNet(nn.Module):
+class CIFAKE_ResNet18(nn.Module):
     def __init__(self, num_classes=2, fine_tune=False, pretrained=True):
         super().__init__()
         self.fine_tune = fine_tune
