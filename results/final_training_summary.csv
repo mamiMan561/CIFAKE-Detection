@@ -1,0 +1,5 @@
+Model,Epochs,Best Epoch,Best Validation Accuracy (%),Training Time (minutes)
+Baseline CNN,15,12,95.58,
+Augmented CNN,15,14,95.67999999999999,
+Baseline ResNet-18,5,5,97.72,13.09446292850004
+Augmented ResNet-18,5,5,97.47,13.95388211181665
